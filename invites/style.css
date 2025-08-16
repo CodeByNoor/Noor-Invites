@@ -1,0 +1,429 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Pacifico&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+
+body {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400; /* 400 normal, 700 bold, etc. */
+    font-style: normal;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+@media (min-width: 300px) and (max-width: 500px) {
+
+    /* Parent container ko center alignment dena */
+    .index-page {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh; 
+        /* gap: 1.5rem;  */
+          background-color: rgb(208, 20, 20);
+    }
+
+    .index-page h2 {
+        font-family: "Pacifico", cursive;
+        font-weight: 400;
+        font-style: normal;
+        color: #fff;
+        font-size: 35px;
+        line-height: 100%;
+        text-align: center;
+        margin-bottom: 4rem;
+    }
+
+    .index-logo img {
+        width: 180px;
+        height: 180px;
+        font-size: 4rem;
+        margin-top: 17rem;
+        object-fit: cover;
+        object-position: center;
+        font-weight:bold;
+    }
+
+
+    .index-btn button{
+    margin-top: 14rem;
+    border-radius: 50%;
+    
+    }
+    .index-btn a {
+        display: inline-block;
+        padding: 1rem 2rem;
+        font-size: 20px;
+        background-color: #fff;
+        color: black;
+        border-radius: 120px; 
+        text-decoration: none;
+        font-weight: 600;
+    }
+    .index-btn button:hover a {
+        background-color: #000;
+        color: #fff;
+        border: 2px solid #fff;
+        }
+
+
+
+        /* ###################### main page #############  */
+
+
+.main-container {
+    min-height: 100vh;
+    padding: 1rem;
+    position: relative;
+    background-color:#e4e3e3;
+}
+
+/* Back button */
+.back-btn {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+}
+
+.back-btn button {
+    background-color: #fff;
+    border-radius: 10%;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    border: none;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.back-btn a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: #000;
+    font-size: 18px;
+    /* font-weight: bold; */
+}
+
+/* Navigation */
+.main-list {
+    margin-top: 60px;
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+.main-list a {
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+    font-family: inherit; 
+    font-size: 18px;
+}
+
+
+.main-list a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    height: 3px;
+    background-color: red;
+    transition: width 0.3s ease;
+}
+
+.main-list a.active::after {
+    width: 100%;
+}
+
+/* Ayat & English translation */
+.ayat {
+    font-family: serif;
+    font-size: 34px;
+    margin-top: 50px;
+    text-align: center;
+    
+}
+
+.main-container p {
+    font-size: 22px;
+    color: #333;
+    margin-top: 5px;
+    text-align: center;
+    font-weight: 500;
+}
+
+/* Couple names */
+.main-name {
+    margin-top: 2rem;
+}
+
+.main-name h1 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 48px;
+    font-weight: 400;
+    color: red;
+    margin-left: 2rem;
+    margin-top: 2rem;
+}
+
+.main-name span {
+    margin: 0 5px;
+    color: #000;
+}
+
+/* Couple image */
+.couple-img {
+    margin-top: 20px;
+    margin-left: 3rem;
+    width: 100%;
+
+}
+
+.couple-img img {
+    width: 840px;
+    max-width: 100%;
+    height: 740px;
+    max-height: 100%;
+    object-fit: cover;
+    object-position: center;
+    justify-content: stretch;
+}
+
+
+
+/* ############# guest ####################  */
+  
+.guest-list{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+   margin-top: 1rem;
+}
+.guest-family{
+    display: flex;
+    flex-direction: column;
+    margin-top: 1rem;
+}
+.guest-family img {
+    border-radius: 10px; /* Image thodi rounded */
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2); /* Thoda shadow effect */
+}
+
+.guest-family a {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color:#D9D9D9; /* Button ka color */
+    color: black;
+    font-weight: bold;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+
+/* ###################  guset name list ##################  */
+
+.guestname-body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+   background-color:#e4e3e3;
+
+}
+
+
+
+.guest-detail {
+    text-align: center;
+    padding: 20px;
+    margin-top: 6.2rem;
+}
+.couple-name {
+    font-family: 'Dancing Script', cursive;
+    font-weight: 400;
+    font-size: 35px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    line-height: 1.2;
+    text-align: center;
+    width: 100%; 
+    max-width: 200px; 
+    margin: 0 auto;
+}
+
+.guest-detail img {
+    width: 18rem;
+    border-radius: 15px;
+    display: block;
+    margin: 0 auto 15px;
+}
+
+.guest-detail h2 {
+    font-weight: bold;
+    font-size: 1.7rem;
+    margin: 5px 0;
+    font-style: italic;
+}
+
+.guest-detail p {
+    font-size: 0.9rem;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.join-btn {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1rem;
+    border-radius: 30px;
+    cursor: pointer;
+    margin-top: 2rem;
+}
+.back-btn a.highlight {
+    color: #000000; /* soft pink tone (cloudy) */
+    background-color: rgba(7, 152, 248, 0.4); /* halka transparent bg */
+    padding: 5px 10px;
+    /* border-radius: 50%; */
+    box-shadow: 0 0 15px rgba(103, 153, 228, 0.8); /* soft glow */
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+.venue-body {
+    font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+
+/* ##################### hall #####################  */
+.hall-imgages {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 339px;
+    height: 399px;
+    margin:5rem auto;
+}
+
+.hall-imgages img {
+    width: 100%;  /* container width le le */
+    height: 317px;
+    object-fit: cover; 
+    object-position: center;
+    border-radius: 12px 12px 0 0; /* thoda stylish curve */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2); /* halka shadow effect */
+}
+.hall-imgages h2{
+    background-color:#CC1616;
+    padding: 10px;
+    width: 339px;
+    color: #fff;
+   font-weight: 400;
+    font-size: 1.7rem;
+}
+.date h2{
+    text-align: center;
+    font-weight: 200;
+    line-height: 100%;
+    font-size: 35px;;
+    margin-bottom: 3rem;
+}
+.date-flex p{
+    border-top:2px solid #0a0a0a ;
+    border-bottom:2px solid black ;
+    padding: 7px;
+    font-size: 25px;
+    font-weight: 400;
+}
+.location {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8px; /* icon aur text ke beech ka space */
+    text-align: center;
+    padding: 10px 0;
+    margin-top: 3rem;
+}
+
+.location i {
+    color: #CC1616;
+    font-size: 32px; /* icon size */
+}
+
+.location p {
+    max-width: 315px;
+    height: 38px;
+    font-size: 17px;
+    line-height: 1.4;
+}
+
+
+/* /* ######### contact #####################  */
+.img-des{
+display: flex;
+flex-direction: row;
+ margin: 2rem;
+ margin-top: 6rem;
+}
+.img-des img{
+    height: 120px;
+    width: 120px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 20px 0 20px;
+    border-color:2px solid #000000;
+}
+.img-des p{
+    background-color: #aaa;
+    padding: 12px;
+    font-size: 16px;
+   height: 120px;
+   width: 237px;
+     border-radius: 20px 0 20px;
+    border-color:2px solid #000000;
+    margin-left: 1rem;
+}
+.uncle-data{
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    text-align: center;
+    margin-top: 6rem;
+}
+.uncle-data img{
+    width: 339px;
+    height: 283px;
+       object-fit: cover;
+    object-position: center;
+    border-radius: 20px 0 20px;
+      background-color: #aaa;
+    padding: 12px;
+
+}
+.uncle-data h2{
+     border-radius: 20px 0 20px;
+      background-color: #aaa;
+    padding: 12px;
+    margin-top: 1rem;
+}
+}
